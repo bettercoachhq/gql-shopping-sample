@@ -1,0 +1,6 @@
+{
+    "watch": ["./", "./node_modules"],
+    "exec": "tsc && node --run start",
+    "ext": "js ts tsx json",
+    "ignore": "./dist"
+}

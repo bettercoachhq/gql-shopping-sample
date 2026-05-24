@@ -43,7 +43,7 @@
     "typescript": "^5.4.5"
   },
   "dependencies": {
-    "@apollo/server": "^4.9.1",
+    "@apollo/server": "^5.5.1",
     "africastalking": "^0.7.3",
     "argon2": "^0.31.0",
     "axios": "^1.7.2",
